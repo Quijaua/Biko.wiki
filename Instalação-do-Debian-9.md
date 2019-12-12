@@ -68,6 +68,7 @@ php artisan storage:link
 chown -R www-data: ../biko
 php artisan config:cache
 a2enmod rewrite
+a2dissite 000-default.conf
 /etc/init.d/apache2 restart
 ```
 
