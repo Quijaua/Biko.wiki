@@ -1,5 +1,5 @@
 ## Instalando o Composer
-```
+```bash
 apt update && apt install wget php7.2-cli php7.2-zip unzip curl
 curl -sS https://getcomposer.org/installer |php
 mv composer.phar /usr/local/bin/composer
@@ -13,8 +13,7 @@ apt-get install apache2 mysql-server php7.2-mysql libapache2-mod-php7.2 git-core
 
 Em /etc/apache2/sites-enabled/biko.edu.conf
 
-```
-
+```apache
 <VirtualHost *:80>
   ServerName biko.edu
   DocumentRoot /var/www/html/biko/public/
