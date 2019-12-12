@@ -5,7 +5,7 @@ curl -sS https://getcomposer.org/installer |php
 mv composer.phar /usr/local/bin/composer
 ```
 ## Stack
-```
+```bash
 apt-get install apache2 mysql-server php7.2-mysql libapache2-mod-php7.2 git-core php7.2-mbstring php7.2-xml php7.2-gd
 ```
 
@@ -35,14 +35,14 @@ upload_max_filesize = 22M
 ```
 
 ## Criando banco de dados
-```
+```mysql
 create database biko;
 grant all on biko.* to biko@localhost identified by 'secret';
 flush privileges;
 ```
 
 ## Instalando biko
-```
+```bash
 cd /var/www/html/
 git clone https://github.com/Quijaua/biko.git
 cd biko
@@ -59,7 +59,7 @@ a2enmod rewrite
 ```
 
 ## Criando usuário administrativo
-```
+```mysql
 INSERT INTO `users` (`id`, `name`, `email`, `email_verified_at`, `password`, `role`, `remember_token`, `created_at`, `updated_at`) VALUES ('1', 'Admin', 'biko@biko.edu', '2019-10-23 00:57:23', ENCRYPT('suasenha'), 'administrador', NULL, '2019-10-23 00:57:23', '2019-10-23 00:57:23');
 ```
 
