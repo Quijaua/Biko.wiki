@@ -47,6 +47,10 @@ cd /var/www/html/
 git clone https://github.com/Quijaua/biko.git
 cd biko
 cp .env-example .env
+```
+Insira as informações do banco de dados no arquivo .env, em DB_DATABASE, DB_USERNAME, DB_PASSWORD.
+
+```bash
 composer install --optimize-autoloader --no-dev
 php artisan key:generate
 composer require doctrine/dbal
