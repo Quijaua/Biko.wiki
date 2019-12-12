@@ -60,7 +60,7 @@ cp .env.example .env
 Insira as informações do banco de dados no arquivo .env, em DB_DATABASE, DB_USERNAME, DB_PASSWORD.
 
 ```bash
-composer install --optimize-autoloader --no-dev
+composer install
 php artisan key:generate
 composer require doctrine/dbal
 php artisan migrate
