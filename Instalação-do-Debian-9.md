@@ -64,5 +64,5 @@ INSERT INTO `users` (`id`, `name`, `email`, `email_verified_at`, `password`, `ro
 ```
 
 Referência
-* https://linuxize.com/post/how-to-install-and-use-composer-on-ubuntu-18-04/
+* [How To Install and Use PHP Composer on Ubuntu 18.04](https://linuxize.com/post/how-to-install-and-use-composer-on-ubuntu-18-04/)
 * [How to Install PHP 7.2 on Debian 9](https://linuxhostsupport.com/blog/how-to-install-php-7-2-on-debian-9/)
