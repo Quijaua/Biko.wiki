@@ -60,8 +60,9 @@ a2enmod rewrite
 ```
 
 ## Criando usuário administrativo
+```
 INSERT INTO `users` (`id`, `name`, `email`, `email_verified_at`, `password`, `role`, `remember_token`, `created_at`, `updated_at`) VALUES ('1', 'Admin', 'biko@biko.edu', '2019-10-23 00:57:23', ENCRYPT('suasenha'), 'administrador', NULL, '2019-10-23 00:57:23', '2019-10-23 00:57:23');
-
+```
 
 Referência
 * https://linuxize.com/post/how-to-install-and-use-composer-on-ubuntu-18-04/
