@@ -63,6 +63,6 @@ a2enmod rewrite
 INSERT INTO `users` (`id`, `name`, `email`, `email_verified_at`, `password`, `role`, `remember_token`, `created_at`, `updated_at`) VALUES ('1', 'Admin', 'biko@biko.edu', '2019-10-23 00:57:23', ENCRYPT('suasenha'), 'administrador', NULL, '2019-10-23 00:57:23', '2019-10-23 00:57:23');
 ```
 
-Referência
+## Referência
 * [How To Install and Use PHP Composer on Ubuntu 18.04](https://linuxize.com/post/how-to-install-and-use-composer-on-ubuntu-18-04/)
 * [How to Install PHP 7.2 on Debian 9](https://linuxhostsupport.com/blog/how-to-install-php-7-2-on-debian-9/)
