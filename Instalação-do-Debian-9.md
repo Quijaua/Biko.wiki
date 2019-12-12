@@ -4,14 +4,14 @@ apt update && apt install wget php7.2-cli php7.2-zip unzip curl
 curl -sS https://getcomposer.org/installer |php
 mv composer.phar /usr/local/bin/composer
 ```
-## Stack
+## Setup
 ```bash
 apt-get install apache2 mysql-server php7.2-mysql libapache2-mod-php7.2 git-core php7.2-mbstring php7.2-xml php7.2-gd
 ```
 
-## Configuração no Apach2
+## Configuração no Apache2
 
-Em /etc/apache2/sites-enabled/biko.edu.conf
+Em /etc/apache2/sites-enabled/biko.edu.conf insira os dados abaixo:
 
 ```apache
 <VirtualHost *:80>
@@ -65,4 +65,4 @@ INSERT INTO `users` (`id`, `name`, `email`, `email_verified_at`, `password`, `ro
 
 Referência
 * https://linuxize.com/post/how-to-install-and-use-composer-on-ubuntu-18-04/
-* https://linuxhostsupport.com/blog/how-to-install-php-7-2-on-debian-9/ How to Install PHP 7.2 on Debian 9
+* [How to Install PHP 7.2 on Debian 9] (https://linuxhostsupport.com/blog/how-to-install-php-7-2-on-debian-9/)
