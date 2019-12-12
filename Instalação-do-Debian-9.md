@@ -1,6 +1,15 @@
+## Instalando PHP 7.2
+```bash
+apt install apt-transport-https lsb-release ca-certificates
+wget -O /etc/apt/trusted.gpg.d/php.gpg https://packages.sury.org/php/apt.gpg
+echo "deb https://packages.sury.org/php/ $(lsb_release -sc) main" > /etc/apt/sources.list.d/php.list
+apt update
+apt upgrade
+```
+
 ## Instalando o Composer
 ```bash
-apt update && apt install wget php7.2-cli php7.2-zip unzip curl
+apt install wget php7.2-cli php7.2-zip unzip curl
 curl -sS https://getcomposer.org/installer |php
 mv composer.phar /usr/local/bin/composer
 ```
