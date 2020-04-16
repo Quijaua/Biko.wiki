@@ -1,5 +1,7 @@
 **php artisan migrate** - Roda apenas alterações estruturais. No começo do projeto, isso significa criar todas as tabelas.
+
 **php artisan migrate:fresh --seed** - Apaga o banco, cria novamente e importa os dados do Seeder.
+
 **php artisan db:seed** - Insere os dados com o seeder sem alterar a estrutura das tabelas.
 
 Mais informações em
