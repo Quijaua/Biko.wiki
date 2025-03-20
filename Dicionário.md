@@ -1,5 +1,3 @@
-# Dicionário
-
 ## **1. Termos de Gestão e Metodologia**  
 - **Épico**: Grande objetivo ou conjunto de funcionalidades dentro de um projeto.  
 - **Tarefa**: Atividade específica dentro de um épico que deve ser executada para alcançar um objetivo.  
